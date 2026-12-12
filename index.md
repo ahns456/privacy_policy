@@ -18,7 +18,7 @@ This page brings together privacy information for VibeForge apps.
 - [Operator and contact](#common)
 - [AlertCoin Native (musun129)](#alertcoin)
 - [AI photo cleaner](#ai-cleaner) · [Existing English policy URL](https://vibeforge.asia/privacy/photocleaner/)
-- [ONE TAKE — pre-launch notice](#one-take)
+- [ONE TAKE privacy notice](#one-take)
 
 <a id="common"></a>
 ## Operator and contact
@@ -29,7 +29,7 @@ This page brings together privacy information for VibeForge apps.
 
 You may contact this email address to request access, correction, deletion, or suspension of the processing of your personal data. Please identify the app and describe your request. Do not send personal videos, photos, identification documents, or authentication information that is not needed for your request. What we can do may depend on our ability to verify the requester and identify the relevant records, as well as legal retention obligations. We will explain the outcome or any limitations. Email addresses, message content, and attachments you send directly are used to handle your enquiry. See each app's section for its specific rights, retention, and deletion provisions.
 
-Combining these notices does not change consent settings or actual data processing in any app. The original Korean AlertCoin policy is preserved in the Korean version of this page. The original English AI photo cleaner policy is preserved below and remains available at its existing URL. Translations do not change those policies. ONE TAKE's section is a pre-launch notice, with unresolved operational matters identified separately.
+Combining these notices does not change consent settings or actual data processing in any app. The original Korean AlertCoin policy is preserved in the Korean version of this page. The original English AI photo cleaner policy is preserved below and remains available at its existing URL. Translations do not change those policies. The ONE TAKE section explains how media access and sharing vary by app version.
 
 ---
 
@@ -321,26 +321,34 @@ The [existing public URL](https://vibeforge.asia/privacy/photocleaner/) and orig
 ---
 
 <a id="one-take"></a>
-## ONE TAKE — pre-launch privacy notice
+## ONE TAKE privacy notice
 
-Published: October 18, 2026. ONE TAKE section updated: **October 24, 2026**. App: **ONE TAKE** (`com.vibeforge.onetake`).
-ONE TAKE is preparing for launch. This advance notice describes the features currently prepared and their data-processing boundaries.
-**The release candidate includes optional service-notice push messaging (FCM), off by default and enabled only after your consent and Android notification permission.**
-The analytics settings and limited QA observations confirmed so far, the enquiry handling procedure, and remaining processing details are set out below. Account-specific operational details and final release testing remain separate. This notice does not announce the app's launch or the availability of all optional features.
+Published: October 18, 2026. ONE TAKE section updated: **December 12, 2026**. App: **ONE TAKE** (`com.vibeforge.onetake`).
+This notice explains how ONE TAKE handles photos and videos on your device and what another app receives when you share files. Features marked as starting with version 1.0.12 depend on which version you have installed. Usage analytics and service notices are separate choices. Both are off by default.
 
 ### ONE TAKE service and on-device data
 
-ONE TAKE is an Android app for recording video, editing production information and effects, and saving/sharing finished videos. It has no sign-up/login, advertising, subscriptions, or in-app purchases. Payments for paid downloads are handled by Google Play.
+ONE TAKE is an Android app for taking, editing, saving and sharing photos and videos. You can use it without an account. It has no advertising, subscriptions or in-app purchases. Google Play handles payments for paid downloads.
 
 | Data | Purpose and processing location | Retention/deletion |
 | --- | --- | --- |
-| Camera video, microphone audio, recordings, and finished videos | Recording, editing, playback, and saving on the device | Subject to the app's recording review and media deletion procedures. Videos in shared media storage may remain after uninstalling. |
+| Photos and videos you capture, recorded sound, device photos and videos you allow the app to read, still frames and edited copies | Capture, gallery display, preview, editing, playback and saving on your device | Edits are saved as separate files. Originals and copies in shared media storage may remain after you uninstall the app. You can manage them in your device gallery. |
 | Brand/production titles, participant information, and editing state | Creation and recovery in app-private storage on the device | Editing state and settings are excluded from automatic backup. They may be lost on uninstall; recovery after reinstalling is not guaranteed. |
 | Listing information, thumbnails, temporary processing data, and settings | On-device listing, editing, and playback | Subject to feature-specific cleanup and Android storage lifecycles. Copies made by the user must be managed separately. |
 
-Production information may include names entered by the user. Videos, audio, thumbnails, and the original text of production information are not uploaded as ONE TAKE usage analytics or service-notice data. If you select another app through sharing, that app receives read access to the selected finished video. Subsequent processing follows the receiving service's policy.
+Film details may include names you enter. Photos, videos, audio, thumbnails and the original text of your film details are not sent as usage analytics or service-notice data.
 
-Camera and microphone permissions are needed to record video and audio. Denying them limits recording; you can change permissions in Android Settings. Uninstalling the app, deleting videos from shared storage, and deleting data sent to external services are separate actions.
+**Capture and gallery access**
+
+ONE TAKE uses the camera to take photos and record video, and the microphone to record sound with video. Denying a capture permission limits the corresponding capture feature.
+
+Starting with version 1.0.12, tapping the start button during initial setup requests the permissions needed for your capture mode, followed by **optional gallery access**. Android may display several prompts. If you already completed setup before updating, you can allow access from the gallery.
+
+The app displays photos and videos that Android allows it to read, grouped by album. It requests storage access on Android 12L and photo and video access on Android 13 or later. On Android 14 or later, you can limit access to selected items. If you decline gallery access, you can still capture media with the relevant capture permissions, view items created in the app or open an individual file with the Android picker. You can change permissions in Android settings at any time.
+
+**Sharing with other apps**
+
+When you choose another app in the Android share menu, that app receives temporary read access to the files you select. Starting with version 1.0.12, you can share one file, several files or a mix of photos and videos. These can include original captures, device files you have allowed the app to access, still frames, edited copies and finished videos. The receiving service’s policies and your settings govern any copies or transfers it makes. Revoking access or uninstalling ONE TAKE does not automatically delete files already saved or copied by another app.
 
 ### Optional ONE TAKE usage analytics
 
@@ -373,7 +381,7 @@ Our operating policy is not to add Google Ads or BigQuery links.
 
 ### Optional ONE TAKE updates and service notices
 
-The release candidate connects to Firebase Cloud Messaging for optional updates and service notices. Notice consent is separate from analytics consent and is OFF by default. Both explicit in-app consent and Android notification/channel permission are required. Declining does not prevent video creation. Advertising, promotional, or personalised messages will not be sent.
+ONE TAKE uses Firebase Cloud Messaging for optional updates and service notices. Notice consent is separate from analytics consent and is OFF by default. Both explicit in-app consent and Android notification/channel permission are required. Declining does not prevent video creation. Advertising, promotional, or personalised messages will not be sent.
 
 When you enable notices, Google Firebase Cloud Messaging and Firebase Installations may use installation identifiers, registration information, app version, SDK/device information, and information needed for communication to deliver notices. The Operator will not maintain a separate token database. Notices will not contain personal video or production information.
 
